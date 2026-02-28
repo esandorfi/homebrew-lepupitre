@@ -1,8 +1,8 @@
 cask "lepupitre" do
-  version "0.2.7"
-  sha256 "c5378e8b3fcee53741e335687edb882b7adb6f3af5ca6b87748a945af3b866e6"
+  version "0.2.8"
+  sha256 "97592a321bd842a18c2a50b3acc92d664381a203fe6c2bb426e108e52d633470"
 
-  url "https://github.com/esandorfi/lepupitre/releases/download/v#{version}/LePupitre_0.2.7_aarch64.dmg"
+  url "https://github.com/esandorfi/lepupitre/releases/download/v#{version}/LePupitre_0.2.8_aarch64.dmg"
 
   name "LePupitre"
   desc "Local-first talk coach"
